@@ -32,5 +32,5 @@ function render(params,push=false){
 }
 document.addEventListener('submit',e=>{if(!e.target.matches('form.get'))return;e.preventDefault();const form=e.target;const fd=new FormData(form);if(!fd.get('group')&&!fd.get('instructor')){const err=form.querySelector('.error');err.style.display='block';err.textContent='Выберите '+(form.querySelector('[name=group]')?'группу':'преподавателя');return;}const params=new URLSearchParams();for(const [k,v]of fd)if(v)params.set(k,v);if(!params.has('period'))params.set('period','2');render(params,true);});
 window.addEventListener('popstate',()=>{const p=new URLSearchParams(location.search);if(p.has('group')||p.has('instructor'))render(p);else showHome();});
-const params=new URLSearchParams(location.search);if(params.has('group')||params.has('instructor'))render(params);else render(new URLSearchParams('group=47190&period=1&date=2026-12-21'));
+const params=new URLSearchParams(location.search);if(params.has('group')||params.has('instructor'))render(params);else showHome();
 })();
