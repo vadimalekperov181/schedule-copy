@@ -1,0 +1,1737 @@
+
+<!DOCTYPE html>
+
+<html lang="ru-RU">
+<head>
+<meta charset="utf-8"/>
+<title>Онлайн расписание</title>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="stylesroot.css" id="setstyle" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<!-- Yandex.Metrika counter -->
+
+
+<!-- /Yandex.Metrika counter -->
+</head>
+<body>
+<div class="wrapper">
+<header>
+<div></div>
+<div>
+<div class="themeswitcher">
+<a class="active" data-theme="dark" href="javascript:void(0)">
+<svg fill="none" height="32" viewbox="0 0 32 32" width="32" xmlns="http://www.w3.org/2000/svg">
+<path d="M30.9027 19.6917L30.9048 19.691C30.9847 19.6665 31.0697 19.6642 31.1508 19.6843C31.2319 19.7045 31.306 19.7463 31.3651 19.8054C31.4241 19.8643 31.466 19.9382 31.4862 20.0191C31.5064 20.0998 31.5044 20.1845 31.4803 20.2642C30.4954 23.4739 28.5238 26.2915 25.8457 28.3164C22.7984 30.6112 19.0248 31.728 15.2194 31.4613C11.4139 31.1947 7.83276 29.5623 5.13525 26.8648C2.43774 24.1673 0.80541 20.5862 0.538736 16.7807C0.272071 12.9753 1.38891 9.20163 3.68368 6.15433C5.70858 3.47625 8.52618 1.50463 11.7359 0.51977C11.8156 0.495603 11.9003 0.493483 11.981 0.513637C12.0619 0.533829 12.1358 0.575622 12.1949 0.63455C12.2539 0.693479 12.2958 0.767329 12.3161 0.848215C12.3364 0.929096 12.3343 1.01398 12.3101 1.09379L12.31 1.09402C11.5285 3.67732 11.4625 6.42427 12.1191 9.04212C12.7757 11.66 14.1302 14.0506 16.0384 15.9593C17.9466 17.868 20.3369 19.2232 22.9546 19.8805C25.5722 20.5378 28.3192 20.4725 30.9027 19.6917ZM25.2961 27.5806L26.4961 26.6806H26.3729C27.8985 25.2854 29.1241 23.5872 29.9681 21.689L30.3525 20.8245L29.4217 20.9939C26.9025 21.4526 24.3097 21.2935 21.8655 20.5303C19.4213 19.7671 17.1987 18.4226 15.3881 16.612C13.5775 14.8014 12.233 12.5787 11.4698 10.1345C10.7066 7.69035 10.5475 5.09755 11.0061 2.5784L11.1759 1.64591L10.3104 2.03227C7.98595 3.0699 5.96267 4.68021 4.42986 6.71254L4.42906 6.71361C2.27634 9.5839 1.23122 13.1344 1.48556 16.7132C1.73989 20.292 3.27663 23.659 5.81363 26.196C8.35063 28.733 11.7176 30.2698 15.2965 30.5241C18.8753 30.7785 22.4258 29.7333 25.2961 27.5806ZM24.6897 26.7818L24.5066 26.9202C21.863 28.834 18.6278 29.7583 15.3673 29.5266C12.0286 29.2894 8.88753 27.8557 6.52074 25.4889C4.15395 23.1221 2.72031 19.981 2.48304 16.6423C2.24578 13.3038 3.22065 9.99175 5.22868 7.31412C6.47129 5.66672 8.05913 4.3164 9.87651 3.35522C9.58388 5.72922 9.8001 8.14228 10.5153 10.4326C11.3266 13.0311 12.7561 15.3941 14.681 17.3191C16.6059 19.244 18.9689 20.6734 21.5675 21.4848C23.8583 22.2001 26.272 22.4163 28.6466 22.1233C27.6873 23.9443 26.3376 25.5359 24.6897 26.7818Z" fill="black" stroke="#242424"></path>
+</svg>
+</a>
+<a class="" data-theme="white" href="javascript:void(0)">
+<svg fill="none" height="36" viewbox="0 0 36 36" width="36" xmlns="http://www.w3.org/2000/svg">
+<path d="M7.551 9.249C7.77617 9.47417 8.08156 9.60067 8.4 9.60067C8.71844 9.60067 9.02383 9.47417 9.249 9.249C9.47417 9.02383 9.60067 8.71844 9.60067 8.4C9.60067 8.08156 9.47417 7.77617 9.249 7.551L6.849 5.151C6.62383 4.92583 6.31844 4.79933 6 4.79933C5.68156 4.79933 5.37617 4.92583 5.151 5.151C4.92583 5.37617 4.79933 5.68156 4.79933 6C4.79933 6.31844 4.92583 6.62383 5.151 6.849L7.551 9.249Z" fill="#DFDFDF"></path>
+<path d="M6 18C6 17.6817 5.87357 17.3765 5.64853 17.1515C5.42348 16.9264 5.11826 16.8 4.8 16.8H1.2C0.88174 16.8 0.576515 16.9264 0.351472 17.1515C0.126428 17.3765 0 17.6817 0 18C0 18.3183 0.126428 18.6235 0.351472 18.8485C0.576515 19.0736 0.88174 19.2 1.2 19.2H4.8C5.11826 19.2 5.42348 19.0736 5.64853 18.8485C5.87357 18.6235 6 18.3183 6 18Z" fill="#DFDFDF"></path>
+<path d="M16.8 4.8V1.2C16.8 0.88174 16.9264 0.576515 17.1515 0.351472C17.3765 0.126428 17.6817 0 18 0C18.3183 0 18.6235 0.126428 18.8485 0.351472C19.0736 0.576515 19.2 0.88174 19.2 1.2V4.8C19.2 5.11826 19.0736 5.42348 18.8485 5.64853C18.6235 5.87357 18.3183 6 18 6C17.6817 6 17.3765 5.87357 17.1515 5.64853C16.9264 5.42348 16.8 5.11826 16.8 4.8Z" fill="#DFDFDF"></path>
+<path d="M27.6 9.6C27.7576 9.60012 27.9137 9.56919 28.0594 9.50896C28.2051 9.44874 28.3375 9.3604 28.449 9.249L30.849 6.849C31.0742 6.62383 31.2007 6.31844 31.2007 6C31.2007 5.68156 31.0742 5.37617 30.849 5.151C30.6238 4.92583 30.3184 4.79933 30 4.79933C29.6816 4.79933 29.3762 4.92583 29.151 5.151L26.751 7.551C26.583 7.71883 26.4685 7.93273 26.4222 8.16563C26.3758 8.39853 26.3996 8.63996 26.4905 8.85935C26.5814 9.07874 26.7353 9.26622 26.9328 9.39806C27.1303 9.52991 27.3625 9.60019 27.6 9.6Z" fill="#DFDFDF"></path>
+<path d="M34.8 16.8H31.2C30.8817 16.8 30.5765 16.9264 30.3515 17.1515C30.1264 17.3765 30 17.6817 30 18C30 18.3183 30.1264 18.6235 30.3515 18.8485C30.5765 19.0736 30.8817 19.2 31.2 19.2H34.8C35.1183 19.2 35.4235 19.0736 35.6485 18.8485C35.8736 18.6235 36 18.3183 36 18C36 17.6817 35.8736 17.3765 35.6485 17.1515C35.4235 16.9264 35.1183 16.8 34.8 16.8Z" fill="#DFDFDF"></path>
+<path clip-rule="evenodd" d="M18 8.4C16.1013 8.4 14.2452 8.96303 12.6665 10.0179C11.0878 11.0728 9.85736 12.5721 9.13076 14.3262C8.40416 16.0804 8.21404 18.0107 8.58446 19.8729C8.95488 21.7351 9.86919 23.4456 11.2118 24.7882C12.5544 26.1308 14.2649 27.0451 16.1271 27.4155C17.9894 27.786 19.9196 27.5958 21.6738 26.8692C23.4279 26.1426 24.9272 24.9122 25.9821 23.3335C27.037 21.7548 27.6 19.8987 27.6 18C27.5972 15.4548 26.5849 13.0146 24.7852 11.2148C22.9854 9.4151 20.5452 8.40278 18 8.4Z" fill="#DFDFDF" fill-rule="evenodd"></path>
+<path d="M7.551 26.751L5.151 29.151C4.92583 29.3762 4.79933 29.6816 4.79933 30C4.79933 30.3184 4.92583 30.6238 5.151 30.849C5.37617 31.0742 5.68156 31.2007 6 31.2007C6.31844 31.2007 6.62383 31.0742 6.849 30.849L9.249 28.449C9.36049 28.3375 9.44893 28.2051 9.50927 28.0595C9.56961 27.9138 9.60067 27.7577 9.60067 27.6C9.60067 27.4423 9.56961 27.2862 9.50927 27.1405C9.44893 26.9949 9.36049 26.8625 9.249 26.751C9.13751 26.6395 9.00515 26.5511 8.85948 26.4907C8.7138 26.4304 8.55767 26.3993 8.4 26.3993C8.24233 26.3993 8.0862 26.4304 7.94052 26.4907C7.79485 26.5511 7.66249 26.6395 7.551 26.751Z" fill="#DFDFDF"></path>
+<path d="M18 30C17.6817 30 17.3765 30.1264 17.1515 30.3515C16.9264 30.5765 16.8 30.8817 16.8 31.2V34.8C16.8 35.1183 16.9264 35.4235 17.1515 35.6485C17.3765 35.8736 17.6817 36 18 36C18.3183 36 18.6235 35.8736 18.8485 35.6485C19.0736 35.4235 19.2 35.1183 19.2 34.8V31.2C19.2 30.8817 19.0736 30.5765 18.8485 30.3515C18.6235 30.1264 18.3183 30 18 30Z" fill="#DFDFDF"></path>
+<path d="M28.449 26.751C28.2238 26.5258 27.9184 26.3993 27.6 26.3993C27.2816 26.3993 26.9762 26.5258 26.751 26.751C26.5258 26.9762 26.3993 27.2816 26.3993 27.6C26.3993 27.9184 26.5258 28.2238 26.751 28.449L29.151 30.849C29.2625 30.9605 29.3949 31.0489 29.5405 31.1093C29.6862 31.1696 29.8423 31.2007 30 31.2007C30.1577 31.2007 30.3138 31.1696 30.4595 31.1093C30.6051 31.0489 30.7375 30.9605 30.849 30.849C30.9605 30.7375 31.0489 30.6051 31.1093 30.4595C31.1696 30.3138 31.2007 30.1577 31.2007 30C31.2007 29.8423 31.1696 29.6862 31.1093 29.5405C31.0489 29.3949 30.9605 29.2625 30.849 29.151L28.449 26.751Z" fill="#DFDFDF"></path>
+</svg>
+</a>
+</div>
+</div>
+</header>
+<section class="content">
+<h2>Группа</h2>
+<form action="index.html" class="get" method="GET">
+<div class="uselect usgroups">
+<a href="javascript:void(0)"><span>Л-12-26</span><svg fill="none" height="10" viewbox="0 0 20 10" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M10.8063 9.6928L19.767 1.33329C19.9166 1.19381 20 1.0085 20 0.815795C20 0.623089 19.9166 0.437778 19.767 0.298296L19.7568 0.289295C19.6843 0.221442 19.597 0.167413 19.5003 0.130492C19.4035 0.0935717 19.2993 0.0745325 19.1941 0.0745325C19.0888 0.0745325 18.9846 0.0935717 18.8878 0.130492C18.7911 0.167413 18.7038 0.221442 18.6313 0.289295L10.1938 8.1613L1.75965 0.289295C1.68714 0.221442 1.59985 0.167413 1.5031 0.130492C1.40635 0.0935717 1.30216 0.0745325 1.19687 0.0745325C1.09158 0.0745325 0.987396 0.0935717 0.890646 0.130492C0.793896 0.167413 0.706608 0.221442 0.63409 0.289295L0.623964 0.298296C0.474377 0.437778 0.390928 0.623089 0.390928 0.815795C0.390928 1.0085 0.474377 1.19381 0.623964 1.33329L9.58459 9.6928C9.66339 9.76631 9.75817 9.82484 9.86317 9.86483C9.96818 9.90482 10.0812 9.92545 10.1955 9.92545C10.3097 9.92545 10.4228 9.90482 10.5278 9.86483C10.6328 9.82484 10.7275 9.76631 10.8063 9.6928Z" fill="#FFE4BD"></path></svg></a>
+<div class="hidden">
+<input class="ui jsearch" placeholder="Начните вводить..." type="text"/>
+<ul class="noli">
+<li>
+<label>
+<input name="group" type="radio" value="31791"/>
+<span>БД-11-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47202"/>
+<span>БД-11-26</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31795"/>
+<span>БД-12-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47206"/>
+<span>БД-12-26</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31838"/>
+<span>БД-202-24</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31809"/>
+<span>БД-21-24</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47160"/>
+<span>БД-21-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31821"/>
+<span>БД-22-24</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47174"/>
+<span>БД-22-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31825"/>
+<span>БД-31-23</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47168"/>
+<span>БД-31-24</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31832"/>
+<span>БД-32-23</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47225"/>
+<span>БД-32-24</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31846"/>
+<span>БУ-11-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47181"/>
+<span>БУ-11-26</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31788"/>
+<span>БУ-12-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47183"/>
+<span>БУ-12-26</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31839"/>
+<span>БУ-21-24</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47161"/>
+<span>БУ-21-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31840"/>
+<span>БУ-22-24</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47182"/>
+<span>БУ-22-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31810"/>
+<span>БУ-23-24</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31815"/>
+<span>БУ-31-23</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47226"/>
+<span>БУ-31-24</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31816"/>
+<span>БУ-32-23</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47205"/>
+<span>БУ-32-24</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31826"/>
+<span>БУ-33-23</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47164"/>
+<span>БУ-33-24</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31805"/>
+<span>ИСП-11-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31806"/>
+<span>ИСП-12-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31819"/>
+<span>ИСП-13-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31827"/>
+<span>ИСП-21-24</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47192"/>
+<span>ИСП-21-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31828"/>
+<span>ИСП-22-24</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47194"/>
+<span>ИСП-22-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31835"/>
+<span>ИСП-23-24</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47162"/>
+<span>ИСП-23-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31801"/>
+<span>ИСП-31-23</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47198"/>
+<span>ИСП-31-24</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31822"/>
+<span>ИСП-32-23</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47220"/>
+<span>ИСП-32-24</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31841"/>
+<span>ИСП-33-23</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47203"/>
+<span>ИСП-33-24</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31807"/>
+<span>ИСП-41-22</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47171"/>
+<span>ИСП-41-23</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31842"/>
+<span>ИСП-42-22</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47176"/>
+<span>ИСП-42-23</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47173"/>
+<span>ИСП-43-23</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47189"/>
+<span>Л-11-26</span>
+</label>
+</li>
+<li>
+<label>
+<input checked="checked" name="group" type="radio" value="47190"/>
+<span>Л-12-26</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31843"/>
+<span>ПСО-31-23</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31837"/>
+<span>ПСО-32-23</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31844"/>
+<span>ПСО-33-23</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31829"/>
+<span>ПСО-34-23</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31834"/>
+<span>ПСО-35-23</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31811"/>
+<span>ПСО-36-23</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31799"/>
+<span>СД-11-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47177"/>
+<span>СД-11-26</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31802"/>
+<span>СД-204-24</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47207"/>
+<span>СД-21-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47215"/>
+<span>ТЭС-11-26</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47216"/>
+<span>ТЭС-12-26</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47217"/>
+<span>ТЭС-13-26</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31818"/>
+<span>Ф-101-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47219"/>
+<span>Ф-101-26</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31793"/>
+<span>Ф-11-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47193"/>
+<span>Ф-11-26</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31794"/>
+<span>Ф-12-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47178"/>
+<span>Ф-12-26</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31824"/>
+<span>Ф-13-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47197"/>
+<span>Ф-13-26</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31796"/>
+<span>Ф-14-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47199"/>
+<span>Ф-14-26</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31800"/>
+<span>Ф-15-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47187"/>
+<span>Ф-15-26</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31786"/>
+<span>Ф-16-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47191"/>
+<span>Ф-16-26</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31847"/>
+<span>Ф-201-24</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47186"/>
+<span>Ф-201-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31851"/>
+<span>Ф-21-24</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47169"/>
+<span>Ф-21-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31812"/>
+<span>Ф-22-24</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47163"/>
+<span>Ф-22-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31792"/>
+<span>Ф-23-24</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47167"/>
+<span>Ф-23-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31814"/>
+<span>Ф-24-24</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47196"/>
+<span>Ф-24-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31813"/>
+<span>Ф-25-24</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47227"/>
+<span>Ф-25-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47214"/>
+<span>Ф-26-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31848"/>
+<span>Ф-31-23</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47209"/>
+<span>Ф-31-24</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31852"/>
+<span>Ф-32-23</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47228"/>
+<span>Ф-32-24</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31833"/>
+<span>Ф-33-23</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47211"/>
+<span>Ф-33-24</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31836"/>
+<span>Ф-34-23</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47175"/>
+<span>Ф-34-24</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31831"/>
+<span>Ф-35-23</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47221"/>
+<span>Ф-35-24</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31804"/>
+<span>Ю-102-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47218"/>
+<span>Ю-102-26</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31790"/>
+<span>Ю-11-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47204"/>
+<span>Ю-11-26</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31830"/>
+<span>Ю-12-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47201"/>
+<span>Ю-12-26</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31797"/>
+<span>Ю-13-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47208"/>
+<span>Ю-13-26</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31849"/>
+<span>Ю-14-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47200"/>
+<span>Ю-14-26</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31798"/>
+<span>Ю-15-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47212"/>
+<span>Ю-15-26</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31817"/>
+<span>Ю-16-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47213"/>
+<span>Ю-16-26</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31803"/>
+<span>Ю-17-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47222"/>
+<span>Ю-202-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31808"/>
+<span>Ю-203-24</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31823"/>
+<span>Ю-205-24</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31820"/>
+<span>Ю-21-24</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47223"/>
+<span>Ю-21-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31789"/>
+<span>Ю-22-24</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47170"/>
+<span>Ю-22-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31845"/>
+<span>Ю-23-24</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47179"/>
+<span>Ю-23-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31850"/>
+<span>Ю-24-24</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47165"/>
+<span>Ю-24-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31785"/>
+<span>Ю-25-24</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47172"/>
+<span>Ю-25-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="31787"/>
+<span>Ю-26-24</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47180"/>
+<span>Ю-26-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47184"/>
+<span>Ю-27-25</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47185"/>
+<span>Ю-31-24</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47166"/>
+<span>Ю-32-24</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47188"/>
+<span>Ю-33-24</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47195"/>
+<span>Ю-34-24</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47224"/>
+<span>Ю-35-24</span>
+</label>
+</li>
+<li>
+<label>
+<input name="group" type="radio" value="47210"/>
+<span>Ю-36-24</span>
+</label>
+</li>
+</ul>
+</div>
+</div>
+<div class="uselect">
+<a href="javascript:void(0)"><span>На неделю</span><svg fill="none" height="10" viewbox="0 0 20 10" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M10.8063 9.6928L19.767 1.33329C19.9166 1.19381 20 1.0085 20 0.815795C20 0.623089 19.9166 0.437778 19.767 0.298296L19.7568 0.289295C19.6843 0.221442 19.597 0.167413 19.5003 0.130492C19.4035 0.0935717 19.2993 0.0745325 19.1941 0.0745325C19.0888 0.0745325 18.9846 0.0935717 18.8878 0.130492C18.7911 0.167413 18.7038 0.221442 18.6313 0.289295L10.1938 8.1613L1.75965 0.289295C1.68714 0.221442 1.59985 0.167413 1.5031 0.130492C1.40635 0.0935717 1.30216 0.0745325 1.19687 0.0745325C1.09158 0.0745325 0.987396 0.0935717 0.890646 0.130492C0.793896 0.167413 0.706608 0.221442 0.63409 0.289295L0.623964 0.298296C0.474377 0.437778 0.390928 0.623089 0.390928 0.815795C0.390928 1.0085 0.474377 1.19381 0.623964 1.33329L9.58459 9.6928C9.66339 9.76631 9.75817 9.82484 9.86317 9.86483C9.96818 9.90482 10.0812 9.92545 10.1955 9.92545C10.3097 9.92545 10.4228 9.90482 10.5278 9.86483C10.6328 9.82484 10.7275 9.76631 10.8063 9.6928Z" fill="#FFE4BD"></path></svg></a>
+<div class="hidden">
+<ul class="noli">
+<li>
+<label>
+<input name="period" type="radio" value="1"/>
+<span>На день</span>
+</label>
+</li>
+<li>
+<label>
+<input checked="checked" name="period" type="radio" value="2"/>
+<span>На неделю</span>
+</label>
+</li>
+<li>
+<label>
+<input name="period" type="radio" value="3"/>
+<span>На месяц</span>
+</label>
+</li>
+<li>
+<label>
+<input autocomplete="off" class="ui min" id="datepicker" name="date" placeholder="Выбрать дату" type="text"/>
+</label>
+</li>
+</ul>
+</div>
+</div>
+<div class="error" style="display: none"></div>
+<button class="ui" type="submit">Расписание</button>
+</form>
+<h2>Преподаватель</h2>
+<form action="index.html" class="get" method="GET">
+<div class="uselect usinstructors">
+<a href="javascript:void(0)"><span>Преподаватель</span><svg fill="none" height="10" viewbox="0 0 20 10" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M10.8063 9.6928L19.767 1.33329C19.9166 1.19381 20 1.0085 20 0.815795C20 0.623089 19.9166 0.437778 19.767 0.298296L19.7568 0.289295C19.6843 0.221442 19.597 0.167413 19.5003 0.130492C19.4035 0.0935717 19.2993 0.0745325 19.1941 0.0745325C19.0888 0.0745325 18.9846 0.0935717 18.8878 0.130492C18.7911 0.167413 18.7038 0.221442 18.6313 0.289295L10.1938 8.1613L1.75965 0.289295C1.68714 0.221442 1.59985 0.167413 1.5031 0.130492C1.40635 0.0935717 1.30216 0.0745325 1.19687 0.0745325C1.09158 0.0745325 0.987396 0.0935717 0.890646 0.130492C0.793896 0.167413 0.706608 0.221442 0.63409 0.289295L0.623964 0.298296C0.474377 0.437778 0.390928 0.623089 0.390928 0.815795C0.390928 1.0085 0.474377 1.19381 0.623964 1.33329L9.58459 9.6928C9.66339 9.76631 9.75817 9.82484 9.86317 9.86483C9.96818 9.90482 10.0812 9.92545 10.1955 9.92545C10.3097 9.92545 10.4228 9.90482 10.5278 9.86483C10.6328 9.82484 10.7275 9.76631 10.8063 9.6928Z" fill="#FFE4BD"></path></svg></a>
+<div class="hidden">
+<input class="ui jsearch" placeholder="Начните вводить..." type="text"/>
+<ul class="noli">
+<li>
+<label>
+<input name="instructor" type="radio" value="46115"/>
+<span>Абдрашитова Р.Ф.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46114"/>
+<span>Адеева Л.Н.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46111"/>
+<span>Азангулова З.Х.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46124"/>
+<span>Айзадуллина О.А.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46102"/>
+<span>Акимова Е.И.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="60623"/>
+<span>Амерханов А.М.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="66923"/>
+<span>Амерханова А.В.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46145"/>
+<span>Аминова Л.Ш.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="60706"/>
+<span>Амирханов А.М.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46146"/>
+<span>Афлятунова Л.Н.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46138"/>
+<span>Ахатова Г.И.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46133"/>
+<span>Бадретдинов А.Ф.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46075"/>
+<span>Банникова Л.Р.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46153"/>
+<span>Басырова Г.Р.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="58258"/>
+<span>Бахтегареева А.А.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46155"/>
+<span>Бронникова О.В.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46125"/>
+<span>Быкова Е.Л.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="58957"/>
+<span>Вакансия б.и.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="58959"/>
+<span>Вакансия б.у.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="57162"/>
+<span>Вакансия г.д.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="58952"/>
+<span>Вакансия М.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46132"/>
+<span>Валеева Е.Г.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="58958"/>
+<span>Ванасия о.д.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46139"/>
+<span>Ванюшов М.Ю.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46071"/>
+<span>Ванюшова Р.Ф.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46118"/>
+<span>Вачаев Н.П.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46088"/>
+<span>Газизов М.З.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46126"/>
+<span>Галеева С.Н.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="64922"/>
+<span>Галяутдинов Д.М.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="62785"/>
+<span>Ганиева С.Ф.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="67611"/>
+<span>Гилемьянова А.А.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="72567"/>
+<span>Гильманов А.Ф.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46073"/>
+<span>Глуховцев В.О.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46109"/>
+<span>Голичев О.А.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46096"/>
+<span>Горбунова Г.В.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46106"/>
+<span>Давлетова Р.Р.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="66894"/>
+<span>Давыдова А.Е.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="54235"/>
+<span>Домрачева М.В.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="66897"/>
+<span>Евдокимов В.Д.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46144"/>
+<span>Елесеева Е.Ф.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="50522"/>
+<span>Ефремова Л.Е.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="66901"/>
+<span>Жилкина А.С.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="72554"/>
+<span>Жмакина П.С.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="52586"/>
+<span>Зарипов Д.Р.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="54165"/>
+<span>Зарипова Г.М.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="50115"/>
+<span>Захаров А.В.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46117"/>
+<span>Ибрагимова Е.В.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46081"/>
+<span>Иванова О.Ф.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46142"/>
+<span>Ильясова Л.Р.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46121"/>
+<span>Имаева А.И.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46100"/>
+<span>Имангулов А.Б.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46129"/>
+<span>Ихсанова Ю.Х.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46107"/>
+<span>Кадочникова К.В.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46140"/>
+<span>Катков В.М.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="62780"/>
+<span>Кашаева Р.А.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46149"/>
+<span>Кислицина А.М.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46113"/>
+<span>Кузнецова М.Л.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="72565"/>
+<span>Ларинбаева И.И.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46098"/>
+<span>Лучникова Н.И.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46101"/>
+<span>Лысенкова А.В.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46099"/>
+<span>Магадиева Р.Р.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46087"/>
+<span>Мазгаров И.Р.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="67608"/>
+<span>Макарян Р.А.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46076"/>
+<span>Мальцева Т.Н.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="50684"/>
+<span>Маргилевская Е.В.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="52018"/>
+<span>Масаева В.А.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46103"/>
+<span>Мельников И.И.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46108"/>
+<span>Мельникова А.А.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="59950"/>
+<span>Мешкова Н.Г.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46127"/>
+<span>Минибаева Э.М.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46080"/>
+<span>Михайлов И.Е.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46137"/>
+<span>Михайлова Т.Э.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46105"/>
+<span>Мурсалимова И.В.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46095"/>
+<span>Мусина А.Р.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46141"/>
+<span>Муталлапова Г.Д.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46136"/>
+<span>Мухамедьянова Э.Р.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="47084"/>
+<span>Мухаметшина Р.И.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46090"/>
+<span>Мухарямова Л.И.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46078"/>
+<span>Назырова З.У.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="56495"/>
+<span>Никифорова Г.Г.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46122"/>
+<span>Новикова А.М.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="63782"/>
+<span>Огий Н.М.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46077"/>
+<span>Пастухова Л.М.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46086"/>
+<span>Переведенцева М.А.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="67208"/>
+<span>Пискунова Л.А.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46112"/>
+<span>Потапова Н.М.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46156"/>
+<span>Рахимова Г.Д.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46097"/>
+<span>Рашитова О.Б.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46070"/>
+<span>Резванова Э.Д.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46069"/>
+<span>Рыцева О.Д.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46148"/>
+<span>Сабитова Л.Ю.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46130"/>
+<span>Саетгалиева Л.Р.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46154"/>
+<span>Салихова Н.Х.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46084"/>
+<span>Самарина В.Б.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46120"/>
+<span>Самигуллина А.Ф.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46147"/>
+<span>Самсонова М.С.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46091"/>
+<span>Санкина Н.Н.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46092"/>
+<span>Сахибгареева Р.А.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46074"/>
+<span>Сильчук Е.Н.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="50694"/>
+<span>Степанова А.И.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="66955"/>
+<span>Сугаепова Л.Г.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46116"/>
+<span>Сухоруков Н.А.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46079"/>
+<span>Талисов Э.Р.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="71155"/>
+<span>Тарасова О.Б.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46131"/>
+<span>Тетерин А.М.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46093"/>
+<span>Тимиргазеева З.М.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46104"/>
+<span>Тимошенко Л.О.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46119"/>
+<span>Тишкина А.А.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46085"/>
+<span>Толстикова Л.Г.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="71305"/>
+<span>Тупикова К.К.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46143"/>
+<span>Ханнанова Л.Р.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46083"/>
+<span>Харрасова А.Р.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46082"/>
+<span>Хусаинова Р.Р.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46151"/>
+<span>Хуторянский Я.А.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46134"/>
+<span>Чернова Е.С.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46152"/>
+<span>Шайдуллина А.И.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46150"/>
+<span>Шалагин А.Ю.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="57161"/>
+<span>Шарафутдинова Т.В.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46110"/>
+<span>Шарифьянова З.Ф.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="49954"/>
+<span>Шафиков М.Р.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46123"/>
+<span>Шафикова Д.Р.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46135"/>
+<span>Щеклеин А.С.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46094"/>
+<span>Юлбарисова А.Р.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46128"/>
+<span>Юнусова С.В.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46072"/>
+<span>Юсупова А.М.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="46089"/>
+<span>Юсупова А.Ф.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="66910"/>
+<span>Якимова Н.В.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="70211"/>
+<span>Яковлева Р.Х.</span>
+</label>
+</li>
+<li>
+<label>
+<input name="instructor" type="radio" value="66957"/>
+<span>Яловега А.В.</span>
+</label>
+</li>
+</ul>
+</div>
+</div>
+<div class="uselect">
+<a href="javascript:void(0)"><span>На неделю</span><svg fill="none" height="10" viewbox="0 0 20 10" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M10.8063 9.6928L19.767 1.33329C19.9166 1.19381 20 1.0085 20 0.815795C20 0.623089 19.9166 0.437778 19.767 0.298296L19.7568 0.289295C19.6843 0.221442 19.597 0.167413 19.5003 0.130492C19.4035 0.0935717 19.2993 0.0745325 19.1941 0.0745325C19.0888 0.0745325 18.9846 0.0935717 18.8878 0.130492C18.7911 0.167413 18.7038 0.221442 18.6313 0.289295L10.1938 8.1613L1.75965 0.289295C1.68714 0.221442 1.59985 0.167413 1.5031 0.130492C1.40635 0.0935717 1.30216 0.0745325 1.19687 0.0745325C1.09158 0.0745325 0.987396 0.0935717 0.890646 0.130492C0.793896 0.167413 0.706608 0.221442 0.63409 0.289295L0.623964 0.298296C0.474377 0.437778 0.390928 0.623089 0.390928 0.815795C0.390928 1.0085 0.474377 1.19381 0.623964 1.33329L9.58459 9.6928C9.66339 9.76631 9.75817 9.82484 9.86317 9.86483C9.96818 9.90482 10.0812 9.92545 10.1955 9.92545C10.3097 9.92545 10.4228 9.90482 10.5278 9.86483C10.6328 9.82484 10.7275 9.76631 10.8063 9.6928Z" fill="#FFE4BD"></path></svg></a>
+<div class="hidden">
+<ul class="noli">
+<li>
+<label>
+<input name="period" type="radio" value="1"/>
+<span>На день</span>
+</label>
+</li>
+<li>
+<label>
+<input checked="checked" name="period" type="radio" value="2"/>
+<span>На неделю</span>
+</label>
+</li>
+<li>
+<label>
+<input name="period" type="radio" value="3"/>
+<span>На месяц</span>
+</label>
+</li>
+<li>
+<label>
+<input autocomplete="off" class="ui min" id="datepicker2" name="date" placeholder="Выбрать дату" type="text"/>
+</label>
+</li>
+</ul>
+</div>
+</div>
+<div class="error" style="display: none"></div>
+<button class="ui" type="submit">Расписание</button>
+</form>
+</section>
+</div>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap" rel="stylesheet"/>
+
+
+
+<link href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css" rel="stylesheet"/>
+<script src="data.js"></script><script src="app.js"></script></body>
+</html>
